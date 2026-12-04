@@ -3,9 +3,9 @@
 	"id": "dumb-mod",
 	"version": "${version}",
 	"name": "dumb mod",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "First mod trying to learn fabric modding, still don't know what to make of this mod",
 	"authors": [
-		"Me!"
+		"Scavenblaze"
 	],
 	"contact": {
 		"homepage": "https://fabricmc.net/",
